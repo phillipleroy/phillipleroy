@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<title>Phillip Le-Roy • ServiceNow Technical Architect • Amsterdam, NL</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#042521"/><stop offset="1" stop-color="#075244"/></linearGradient>
+<linearGradient id="top" x2="1" y2=".8"><stop stop-color="#d5ffa9"/><stop offset="1" stop-color="#64e69d"/></linearGradient>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 20L40 0 80 20 40 40Z" fill="none" stroke="#7cfcc0" stroke-opacity=".14"/><circle cx="40" r="2" fill="#87ffcd" opacity=".36"/></pattern>
+<linearGradient id="fade"><stop offset=".41" stop-color="white" stop-opacity="0"/><stop offset=".78" stop-color="white"/></linearGradient>
+<mask id="mask"><rect width="1200" height="330" fill="url(#fade)"/></mask>
+<clipPath id="frame"><rect width="1200" height="330" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="330" fill="url(#bg)"/>
+<rect width="1200" height="330" fill="url(#grid)" mask="url(#mask)"/>
+<g fill="none" stroke="#92ffbb" stroke-width="2">
+<path d="M680 240l80-40h80m200-80h40l120-60M1040 200h40l120 60M680 80l80 40h80"/>
+<circle cx="680" cy="240" r="6"/><circle cx="680" cy="80" r="6"/><circle cx="1120" cy="100" r="5" fill="#bdff89"/><circle cx="1120" cy="220" r="5" fill="#bdff89"/>
+</g>
+<g transform="translate(940 222)" stroke="#54d7a1" stroke-width="2">
+<path fill="#053c33" d="M-145 0v12q0 6 10 11l119 59q16 8 32 0l119-59q10-5 10-11V0Z"/>
+<path fill="#085544" d="M-135 -10l119-59q16-8 32 0l119 59q20 10 0 20L16 69q-16 8-32 0l-119-59q-20-10 0-20Z"/>
+</g>
+<g transform="translate(940 172)" stroke="#71ffc0" stroke-width="2">
+<path fill="#053c33" d="M-145 0v12q0 6 10 11l119 59q16 8 32 0l119-59q10-5 10-11V0Z"/>
+<path fill="#11966d" d="M-135 -10l119-59q16-8 32 0l119 59q20 10 0 20L16 69q-16 8-32 0l-119-59q-20-10 0-20Z"/>
+</g>
+<g transform="translate(940 122)" stroke="#daffbc" stroke-width="2">
+<path fill="#053c33" d="M-145 0v12q0 6 10 11l119 59q16 8 32 0l119-59q10-5 10-11V0Z"/>
+<path fill="url(#top)" d="M-135 -10l119-59q16-8 32 0l119 59q20 10 0 20L16 69q-16 8-32 0l-119-59q-20-10 0-20Z"/>
+</g>
+<g transform="translate(940 122) scale(1 .5)" stroke="#084737" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M-52 0h104M0 0v-38"/><g fill="#084737"><circle cx="-52" r="10"/><circle cx="52" r="10"/><circle cy="-38" r="10"/></g><circle r="16" fill="#a5ffae"/></g>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<circle cx="72" cy="78" r="8" fill="#b7fc86"/>
+<text x="97" y="86" font-size="23" letter-spacing="4" font-weight="bold" fill="#b7fc86">AMSTERDAM, NL</text>
+<text x="59" y="185" font-size="86" letter-spacing="-4" font-weight="700" fill="#f3fff8">Phillip Le-Roy</text>
+<text x="64" y="247" font-size="35" fill="#a4f6ca">ServiceNow Technical Architect</text>
+</g></g></svg>
