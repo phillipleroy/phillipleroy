@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365">
+<title>GitHub activity, Jan 2026 – 14 Dec 2026. 229 contributions across 43 active days.</title>
+<defs><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#6ce7ae"/><stop offset="1" stop-color="#22886e"/></linearGradient></defs>
+<rect width="1000" height="365" rx="22" fill="#042d28"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#b9e8d8" font-size="21">
+<text x="40" y="46" fill="#b7fc86" letter-spacing="3" font-weight="bold">GITHUB ACTIVITY</text>
+<text x="960" y="46" text-anchor="end">Jan 2026 – 14 Dec 2026</text>
+<path d="M40 69H960 M336 89v48 M650 89v48 M40 304H960" stroke="#347062" fill="none"/>
+<text x="40" y="128"><tspan fill="#f3fff8" font-weight="bold" font-size="44">229</tspan><tspan dx="12">Contributions</tspan></text>
+<text x="365" y="128"><tspan fill="#f3fff8" font-weight="bold" font-size="44">43</tspan><tspan dx="12">Active days</tspan></text>
+<text x="680" y="128"><tspan fill="#f3fff8" font-weight="bold" font-size="44">59</tspan><tspan dx="12">Best month</tspan></text>
+<g text-anchor="middle">
+<rect x="58" y="302.10" width="48" height="1.9" rx="5" fill="url(#bar)"/>
+<text x="82" y="291.10" fill="#f3fff8">1</text>
+<text x="82" y="339">Jan</text></g>
+<g text-anchor="middle">
+<rect x="134" y="192.00" width="48" height="112.0" rx="5" fill="#b7fc86"/>
+<text x="158" y="181.00" fill="#f3fff8">59</text>
+<text x="158" y="339">Feb</text></g>
+<g text-anchor="middle">
+<rect x="210" y="304.00" width="48" height="0.0" rx="5" fill="url(#bar)"/>
+<text x="234" y="293.00" fill="#f3fff8">0</text>
+<text x="234" y="339">Mar</text></g>
+<g text-anchor="middle">
+<rect x="286" y="247.05" width="48" height="56.95" rx="5" fill="url(#bar)"/>
+<text x="310" y="236.05" fill="#f3fff8">30</text>
+<text x="310" y="339">Apr</text></g>
+<g text-anchor="middle">
+<rect x="362" y="220.47" width="48" height="83.53" rx="5" fill="url(#bar)"/>
+<text x="386" y="209.47" fill="#f3fff8">44</text>
+<text x="386" y="339">May</text></g>
+<g text-anchor="middle">
+<rect x="438" y="279.32" width="48" height="24.68" rx="5" fill="url(#bar)"/>
+<text x="462" y="268.32" fill="#f3fff8">13</text>
+<text x="462" y="339">Jun</text></g>
+<g text-anchor="middle">
+<rect x="514" y="252.75" width="48" height="51.25" rx="5" fill="url(#bar)"/>
+<text x="538" y="241.75" fill="#f3fff8">27</text>
+<text x="538" y="339">Jul</text></g>
+<g text-anchor="middle">
+<rect x="590" y="304.00" width="48" height="0.0" rx="5" fill="url(#bar)"/>
+<text x="614" y="293.00" fill="#f3fff8">0</text>
+<text x="614" y="339">Aug</text></g>
+<g text-anchor="middle">
+<rect x="666" y="264.14" width="48" height="39.86" rx="5" fill="url(#bar)"/>
+<text x="690" y="253.14" fill="#f3fff8">21</text>
+<text x="690" y="339">Sep</text></g>
+<g text-anchor="middle">
+<rect x="742" y="302.10" width="48" height="1.9" rx="5" fill="url(#bar)"/>
+<text x="766" y="291.10" fill="#f3fff8">1</text>
+<text x="766" y="339">Oct</text></g>
+<g text-anchor="middle">
+<rect x="818" y="286.92" width="48" height="17.08" rx="5" fill="url(#bar)"/>
+<text x="842" y="275.92" fill="#f3fff8">9</text>
+<text x="842" y="339">Nov</text></g>
+<g text-anchor="middle">
+<rect x="894" y="258.44" width="48" height="45.56" rx="5" fill="url(#bar)"/>
+<text x="918" y="247.44" fill="#f3fff8">24</text>
+<text x="918" y="339">Dec</text></g>
+</g></svg>

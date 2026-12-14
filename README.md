@@ -2,6 +2,8 @@
 
 I'm Phillip, a Brazilian technical architect based in Amsterdam. I build tools that help ServiceNow teams answer two questions I hear often. **Can we trust our CMDB?** And **what should we test before the next upgrade?**
 
+![Monthly GitHub contributions, active days and best month](assets/activity.svg)
+
 ## ServiceNow projects
 
 ### [GlideScopeLabs ↗](https://phillipleroy.github.io/glidescopelabs/)
