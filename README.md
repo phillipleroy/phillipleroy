@@ -1,25 +1,13 @@
-![Phillip Le-Roy • ServiceNow Technical Architect • Amsterdam, NL](assets/profile.svg)
+## Phillip Le-Roy
 
-I'm Phillip, a Brazilian technical architect based in Amsterdam. I build tools that help ServiceNow teams answer two questions I hear often. **Can we trust our CMDB?** And **what should we test before the next upgrade?**
+I'm a Brazilian technical architect based in Amsterdam. I build tools that help ServiceNow teams assess CMDB quality and plan upgrades.
 
-![Monthly GitHub contributions, active days and best month](assets/activity.svg)
+**[GlideScopeLabs](https://phillipleroy.github.io/glidescopelabs/)** · CSDM assessments, scripts and reports · [Source](https://github.com/phillipleroy/glidescopelabs)
 
-## ServiceNow projects
+**[Upgrade Brief](https://phillipleroy.github.io/upgrade-brief/)** · Upgrade risks, test priorities and monthly release notes · [Source](https://github.com/phillipleroy/upgrade-brief)
 
-### [GlideScopeLabs ↗](https://phillipleroy.github.io/glidescopelabs/)
+**[Pioneer Helper](https://github.com/phillipleroy/Pioneer-Helper)** · My iPhone and iPad app for tracking ministry time
 
-Explore scripts, reports and assessments for ServiceNow. The **CSDM assessment** is a good starting point if you're reviewing how your CMDB maps to the Common Service Data Model.
+![Monthly GitHub contributions, active days and busiest month](assets/activity.svg)
 
-[Browse the source](https://github.com/phillipleroy/glidescopelabs) · JavaScript
-
-### [Upgrade Brief ↗](https://phillipleroy.github.io/upgrade-brief/)
-
-Choose your current release to see what’s changing, which risks deserve attention and what to test. **Monthly Release Radar** also covers Store app updates and platform patches, with links to the official documentation.
-
-[Browse the source](https://github.com/phillipleroy/upgrade-brief) · TypeScript
-
----
-
-Outside ServiceNow, I build iPhone and iPad apps like [Pioneer Helper](https://github.com/phillipleroy/Pioneer-Helper).
-
-[Explore all my repositories →](https://github.com/phillipleroy?tab=repositories)
+[All repositories →](https://github.com/phillipleroy?tab=repositories)
