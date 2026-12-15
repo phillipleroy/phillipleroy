@@ -1,56 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180">
-<title>Jan 2026 – 14 Dec 2026. 231 contributions across 43 active days. Peak month: 59.</title>
-<rect width="840" height="180" rx="14" fill="#07382f"/>
-<g font-family="Helvetica Neue,Arial,sans-serif" fill="#c6e7dc" font-size="18">
-<text x="28" y="40" font-size="21"><tspan fill="#f3fff8" font-weight="bold">231 contributions</tspan> · 43 active days</text>
-<text x="812" y="40" text-anchor="end">Jan 2026 – 14 Dec 2026</text>
-<g text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154">
+<title>Phillip Le-Roy · Jan 2026 – 15 Dec 2026. 241 contributions across 43 active days.</title>
+<rect width="840" height="154" rx="14" fill="#06392f"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#cef3df" font-size="17">
+<text x="29" y="75" fill="#f3fff8" font-weight="bold" font-size="44" letter-spacing="-1.7">Phillip Le-Roy</text>
+<text x="32" y="110" fill="#adf599" font-size="20">Amsterdam, NL</text>
+<text x="421" y="38" font-size="18"><tspan fill="#f3fff8" font-weight="bold">241 contributions</tspan> · 43 active days</text>
+<g>
 <title>January 2026: 1 contributions</title>
-<rect x="40" y="132" width="34" height="2" rx="3" fill="#51b994"/>
-<text x="57" y="161">Jan</text></g>
-<g text-anchor="middle">
+<rect x="423" y="101" width="23" height="3" rx="2" fill="#59c39d"/></g>
+<g>
 <title>February 2026: 59 contributions</title>
-<rect x="106" y="78" width="34" height="56" rx="3" fill="#b7fc86"/>
-<text x="123" y="161">Feb</text></g>
-<text x="123" y="71" text-anchor="middle" fill="#b7fc86" font-weight="bold">59</text>
-<g text-anchor="middle">
+<rect x="456" y="56" width="23" height="48" rx="2" fill="#b7fc86"/></g>
+<g>
 <title>March 2026: 0 contributions</title>
-<rect x="172" y="134" width="34" height="0" rx="3" fill="#51b994"/>
-<text x="189" y="161">Mar</text></g>
-<g text-anchor="middle">
+<rect x="489" y="102" width="23" height="2" rx="2" fill="#427164"/></g>
+<g>
 <title>April 2026: 30 contributions</title>
-<rect x="238" y="106" width="34" height="28" rx="3" fill="#51b994"/>
-<text x="255" y="161">Apr</text></g>
-<g text-anchor="middle">
+<rect x="522" y="80" width="23" height="24" rx="2" fill="#59c39d"/></g>
+<g>
 <title>May 2026: 44 contributions</title>
-<rect x="304" y="92" width="34" height="42" rx="3" fill="#51b994"/>
-<text x="321" y="161">May</text></g>
-<g text-anchor="middle">
+<rect x="555" y="68" width="23" height="36" rx="2" fill="#59c39d"/></g>
+<g>
 <title>June 2026: 13 contributions</title>
-<rect x="370" y="122" width="34" height="12" rx="3" fill="#51b994"/>
-<text x="387" y="161">Jun</text></g>
-<g text-anchor="middle">
+<rect x="588" y="93" width="23" height="11" rx="2" fill="#59c39d"/></g>
+<g>
 <title>July 2026: 27 contributions</title>
-<rect x="436" y="108" width="34" height="26" rx="3" fill="#51b994"/>
-<text x="453" y="161">Jul</text></g>
-<g text-anchor="middle">
+<rect x="621" y="82" width="23" height="22" rx="2" fill="#59c39d"/></g>
+<g>
 <title>August 2026: 0 contributions</title>
-<rect x="502" y="134" width="34" height="0" rx="3" fill="#51b994"/>
-<text x="519" y="161">Aug</text></g>
-<g text-anchor="middle">
+<rect x="654" y="102" width="23" height="2" rx="2" fill="#427164"/></g>
+<g>
 <title>September 2026: 21 contributions</title>
-<rect x="568" y="114" width="34" height="20" rx="3" fill="#51b994"/>
-<text x="585" y="161">Sep</text></g>
-<g text-anchor="middle">
+<rect x="687" y="87" width="23" height="17" rx="2" fill="#59c39d"/></g>
+<g>
 <title>October 2026: 1 contributions</title>
-<rect x="634" y="132" width="34" height="2" rx="3" fill="#51b994"/>
-<text x="651" y="161">Oct</text></g>
-<g text-anchor="middle">
+<rect x="720" y="101" width="23" height="3" rx="2" fill="#59c39d"/></g>
+<g>
 <title>November 2026: 9 contributions</title>
-<rect x="700" y="125" width="34" height="9" rx="3" fill="#51b994"/>
-<text x="717" y="161">Nov</text></g>
-<g text-anchor="middle">
-<title>December 2026: 26 contributions</title>
-<rect x="766" y="109" width="34" height="25" rx="3" fill="#51b994"/>
-<text x="783" y="161">Dec</text></g>
+<rect x="753" y="97" width="23" height="7" rx="2" fill="#59c39d"/></g>
+<g>
+<title>December 2026: 36 contributions</title>
+<rect x="786" y="75" width="23" height="29" rx="2" fill="#59c39d"/></g>
+<text x="422" y="132" font-size="15">Jan 2026</text>
+<text x="809" y="132" text-anchor="end" font-size="15">15 Dec 2026</text>
 </g></svg>

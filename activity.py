@@ -40,22 +40,22 @@ values = [sum(cal.counts[d] for d in days if d.replace(day=1)==m) for m in month
 peak = max(values)
 period = f'{months[0]:%b %Y} – {end:%d %b %Y}'
 active = sum(c > 0 for c in counts)
-svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180">
-<title>{period}. {sum(counts)} contributions across {active} active days. Peak month: {peak}.</title>
-<rect width="840" height="180" rx="14" fill="#07382f"/>
-<g font-family="Helvetica Neue,Arial,sans-serif" fill="#c6e7dc" font-size="18">
-<text x="28" y="40" font-size="21"><tspan fill="#f3fff8" font-weight="bold">{sum(counts)} contributions</tspan> · {active} active days</text>
-<text x="812" y="40" text-anchor="end">{period}</text>"""]
+svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154">
+<title>Phillip Le-Roy · {period}. {sum(counts)} contributions across {active} active days.</title>
+<rect width="840" height="154" rx="14" fill="#06392f"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#cef3df" font-size="17">
+<text x="29" y="75" fill="#f3fff8" font-weight="bold" font-size="44" letter-spacing="-1.7">Phillip Le-Roy</text>
+<text x="32" y="110" fill="#adf599" font-size="20">Amsterdam, NL</text>
+<text x="421" y="38" font-size="18"><tspan fill="#f3fff8" font-weight="bold">{sum(counts)} contributions</tspan> · {active} active days</text>"""]
 for i, (month, v) in enumerate(zip(months, values)):
-    x = 57 + i * 66
-    height = max(2, round(v * 56 / peak)) if v else 0
+    x = 423 + i * 33
+    height = max(3, round(v * 48 / peak)) if v else 2
     best = v == peak and peak > 0
-    color = '#b7fc86' if best else '#51b994'
-    svg.append(f"""<g text-anchor="middle">
+    color = '#b7fc86' if best else '#59c39d' if v else '#427164'
+    svg.append(f"""<g>
 <title>{month:%B %Y}: {v} contributions</title>
-<rect x="{x-17}" y="{134-height}" width="34" height="{height}" rx="3" fill="{color}"/>
-<text x="{x}" y="161">{month:%b}</text></g>""")
-    if best:
-        svg.append(f'<text x="{x}" y="71" text-anchor="middle" fill="{color}" font-weight="bold">{v}</text>')
-svg.append('</g></svg>')
+<rect x="{x}" y="{104-height}" width="23" height="{height}" rx="2" fill="{color}"/></g>""")
+svg.append(f"""<text x="422" y="132" font-size="15">{months[0]:%b %Y}</text>
+<text x="809" y="132" text-anchor="end" font-size="15">{end:%d %b %Y}</text>
+</g></svg>""")
 Path('assets/activity.svg').write_text('\n'.join(svg)+'\n')
